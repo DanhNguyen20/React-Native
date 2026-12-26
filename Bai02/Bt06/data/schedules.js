@@ -1,0 +1,77 @@
+
+export const weekDays = [
+  { id: '2', name: 'T2', date: '21' },
+  { id: '3', name: 'T3', date: '22' },
+  { id: '4', name: 'T4', date: '23' },
+  { id: '5', name: 'T5', date: '24' },
+  { id: '6', name: 'T6', date: '25' },
+  { id: '7', name: 'T7', date: '26' },
+  { id: '1', name: 'CN', date: '27' },
+];
+
+export const schedules = [
+  {
+    id: '1',
+    day: '2',
+    subject: 'Lập trình React Native',
+    room: 'Phòng A101',
+    time: '07:30 - 09:30',
+    teacher: 'Nguyễn Văn An',
+    color: '#6C63FF',
+  },
+  {
+    id: '2',
+    day: '2',
+    subject: 'Cơ sở dữ liệu',
+    room: 'Phòng B203',
+    time: '13:00 - 15:00',
+    teacher: 'Trần Thị Mai',
+    color: '#FF9800',
+  },
+  {
+    id: '3',
+    day: '3',
+    subject: 'Thiết kế giao diện',
+    room: 'Phòng C102',
+    time: '08:00 - 10:00',
+    teacher: 'Lê Minh Tuấn',
+    color: '#00A896',
+  },
+  {
+    id: '4',
+    day: '4',
+    subject: 'Lập trình JavaScript',
+    room: 'Phòng A202',
+    time: '09:00 - 11:00',
+    teacher: 'Phạm Thị Lan',
+    color: '#E91E63',
+  },
+  {
+    id: '5',
+    day: '5',
+    subject: 'Phân tích thiết kế hệ thống',
+    room: 'Phòng B105',
+    time: '13:30 - 15:30',
+    teacher: 'Nguyễn Văn Bình',
+    color: '#2196F3',
+  },
+  {
+    id: '6',
+    day: '6',
+    subject: 'Tiếng Anh chuyên ngành',
+    room: 'Phòng D301',
+    time: '07:30 - 09:30',
+    teacher: 'Hoàng Thu Hà',
+    color: '#9C27B0',
+  },
+  {
+    id: '7',
+    day: '7',
+    subject: 'Thực hành React Native',
+    room: 'Phòng máy M02',
+    time: '08:00 - 11:00',
+    teacher: 'Nguyễn Văn An',
+    color: '#009688',
+  },
+];
+
