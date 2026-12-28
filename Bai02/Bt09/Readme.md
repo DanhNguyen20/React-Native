@@ -7,7 +7,7 @@ Ngôn ngữ: JavaScript
 Chủ đề: Ứng dụng học từ vựng tiếng Anh bằng Flashcard.
 2. Link ứng dụng
 Link Expo Snack: https://snack.expo.dev/@nguyenthanhdanh/-flashcard-app
-Link GitHub: [Dán link repository Bt09 tại đây]
+Link GitHub:https://github.com/DanhNguyen20/React-Native/tree/main/Bai02/Bt09
 3. Giới thiệu ứng dụng
 
 FlashCardApp là ứng dụng hỗ trợ học từ vựng tiếng Anh thông qua phương pháp Flashcard.
