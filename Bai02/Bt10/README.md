@@ -7,7 +7,7 @@ Quản lý trạng thái: Redux Toolkit, React Redux
 Ngôn ngữ: JavaScript
 2. Link ứng dụng
 Link Expo: https://snack.expo.dev/@nguyenthanhdanh/shopping-app
-Link GitHub: [Dán link repository Bt10 tại đây]
+Link GitHub: https://github.com/DanhNguyen20/React-Native/tree/main/Bai02/Bt10
 3. Mô tả ứng dụng
 
 ShoppingApp là ứng dụng mua sắm được xây dựng bằng React Native. Ứng dụng cho phép người dùng xem danh sách sản phẩm, xem thông tin chi tiết, thêm sản phẩm vào giỏ hàng và thực hiện thanh toán giả lập.
