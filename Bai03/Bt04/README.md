@@ -7,7 +7,7 @@ Thư viện lưu trữ: AsyncStorage.
 Quản lý trạng thái: React Hooks (useState, useEffect).
 2. Link ứng dụng
 Link Expo: https://snack.expo.dev/@nguyenthanhdanh/profileapp
-Link GitHub Bt04: [Dán link GitHub tại đây]
+Link GitHub Bt04: https://github.com/DanhNguyen20/React-Native/tree/main/Bai03/Bt04
 3. Mô tả chức năng
 
 Ứng dụng ProfileApp được xây dựng để quản lý thông tin hồ sơ sinh viên với các chức năng:
