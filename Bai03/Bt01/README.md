@@ -7,7 +7,7 @@ Nền tảng: Expo
 Ngôn ngữ: JavaScript
 2. Link ứng dụng
 Link Expo: https://snack.expo.dev/@nguyenthanhdanh/allert-app
-Link GitHub: [Dán link repository Bt01 tại đây]
+Link GitHub: https://github.com/DanhNguyen20/React-Native/tree/main/Bai03/Bt01
 3. Mô tả ứng dụng
 
 AllertApp là ứng dụng React Native minh họa cách sử dụng Alert API để hiển thị thông báo và hộp thoại xác nhận thao tác từ người dùng.
