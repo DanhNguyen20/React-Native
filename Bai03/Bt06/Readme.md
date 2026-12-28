@@ -4,7 +4,7 @@ Tên ứng dụng: OfflineNoteApp
 Tên bài nộp: Bt06
 Môn học: Lập trình ứng dụng React Native
 Công nghệ: React Native, Expo
-GitHub: [Dán link GitHub Bt06 tại đây]
+GitHub: https://github.com/DanhNguyen20/React-Native/tree/main/Bai03/Bt06
 Expo: https://snack.expo.dev/@nguyenthanhdanh/offlinenoteapp
 2. Mô tả ứng dụng
 
