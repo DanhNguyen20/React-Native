@@ -22,8 +22,8 @@ Xem thông tin cá nhân.
 Cài đặt thông báo và xem thông tin liên hệ.
 3. Link ứng dụng
 Tên ứng dụng Expo: TravellingApp
-Link Expo: [DÁN LINK EXPO TẠI ĐÂY]
-Link GitHub: [DÁN LINK REPOSITORY Bt08 TẠI ĐÂY]
+Link Expo: https://snack.expo.dev/@nguyenthanhdanh/travellingapp
+Link GitHub:https://github.com/DanhNguyen20/React-Native/edit/main/Bai02/Bt08
 4. Các màn hình của ứng dụng
 4.1. Màn hình Trang chủ (HomeTab)
 
