@@ -383,10 +383,10 @@ Người dùng nhấn nút Xác nhận.
 Người dùng có thể chọn Đổi lịch để chỉnh sửa thông tin hoặc quay về Trang chủ.
 8. Link ứng dụng Expo
 Tên ứng dụng: BookingApp
-Link Expo: [DÁN LINK EXPO CỦA BẠN TẠI ĐÂY]
+Link Expo: https://snack.expo.dev/@nguyenthanhdanh/bookingapp
 9. Link GitHub
 Repository: React-Native/Bai02/Bt07
-Link GitHub: [DÁN LINK REPOSITORY BT07 TẠI ĐÂY]
+Link GitHub:https://github.com/DanhNguyen20/React-Native/tree/main/Bai02/Bt07
 10. Kết luận
 
 Sau khi hoàn thành bài thực hành, xây dựng được ứng dụng BookingApp bằng React Native với 4 màn hình chính và 4 component theo yêu cầu.
