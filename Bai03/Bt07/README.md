@@ -7,7 +7,7 @@ Ngôn ngữ: JavaScript
 Repository: Bai03/Bt07
 2. Link ứng dụng
 Expo Snack: https://snack.expo.dev/@nguyenthanhdanh/gpsapp
-GitHub Bt07: Dán link GitHub tại đây
+GitHub Bt07: https://github.com/DanhNguyen20/React-Native/tree/main/Bai03/Bt07
 3. Các chức năng chính
 Yêu cầu quyền truy cập vị trí thiết bị.
 Hiển thị tọa độ GPS hiện tại.
