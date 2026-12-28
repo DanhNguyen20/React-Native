@@ -8,7 +8,7 @@ Ngôn ngữ: JavaScript
 Thư viện: Expo Clipboard, React Native, Ionicons
 2. Link ứng dụng
 Link Expo: https://snack.expo.dev/@nguyenthanhdanh/clipboard-app
-Link GitHub: [Dán link repository Bt02 tại đây]
+Link GitHub: https://github.com/DanhNguyen20/React-Native/tree/main/Bai03/Bt02
 3. Mô tả ứng dụng
 
 ClipboardApp là ứng dụng được xây dựng bằng React Native, sử dụng Clipboard API để thực hiện các thao tác sao chép và dán văn bản.
