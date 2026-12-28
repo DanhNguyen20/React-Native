@@ -87,5 +87,5 @@ Biết cách sử dụng Component riêng để tái sử dụng giao diện và
 9. Thông tin nộp bài
 Tên repository: Bt03
 Tên ứng dụng: ScreenApp
-Link GitHub: [Dán link repository Bt03 tại đây]
+Link GitHub: https://github.com/DanhNguyen20/React-Native/tree/main/Bai03/Bt03
 Link Expo: https://snack.expo.dev/@nguyenthanhdanh/screenapp
