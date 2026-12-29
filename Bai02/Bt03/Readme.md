@@ -9,7 +9,7 @@ Bài thực hành: Bài 02 - Xây dựng giao diện ứng dụng bán hàng.
 
 Link ứng dụng Expo: https://snack.expo.dev/@nguyenthanhdanh/productapp
 
-Link GitHub Bt03: [Dán link GitHub repository Bt03 tại đây]
+Link GitHub Bt03: https://github.com/DanhNguyen20/React-Native/tree/main/Bai02/Bt03
 
 2. Giới thiệu ứng dụng
 
