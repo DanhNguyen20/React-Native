@@ -206,4 +206,4 @@ AsyncStorage
 React Hooks: useState, useEffect, useRef
 React Native Components: View, Text, TextInput, Switch, TouchableOpacity, ScrollView, Alert, Animated.
 8. Repository GitHub
-Link GitHub Bt01: [Dán link repository GitHub tại đây]
+Link GitHub Bt01: https://github.com/DanhNguyen20/React-Native/tree/main/Bai04/Bt01
