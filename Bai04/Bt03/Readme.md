@@ -8,7 +8,7 @@ Bài thực hành: Bài 04 - Cơ sở dữ liệu và lưu trữ trên thiết b
 
 Link ứng dụng Expo: https://snack.expo.dev/@nguyenthanhdanh/studentapp
 
-Link GitHub Bt03: [Dán link repository GitHub tại đây]
+Link GitHub Bt03: https://github.com/DanhNguyen20/React-Native/tree/main/Bai04/Bt03
 
 2. Giới thiệu ứng dụng
 
