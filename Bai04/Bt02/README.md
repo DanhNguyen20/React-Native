@@ -509,4 +509,4 @@ NotebookApp đã xây dựng các chức năng quản lý ghi chú cơ bản, h�
 Thông qua bài thực hành, em hiểu rõ hơn về cách quản lý dữ liệu cục bộ và thao tác với tệp trong React Native.
 
 10. Repository GitHub
-Link GitHub Bt02: [DÁN LINK REPOSITORY GITHUB TẠI ĐÂY]
+Link GitHub Bt02: https://github.com/DanhNguyen20/React-Native/edit/main/Bai04/Bt02
